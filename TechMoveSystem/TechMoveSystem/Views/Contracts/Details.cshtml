@@ -1,0 +1,70 @@
+﻿@model TechMoveSystem.Models.Contract
+
+@{
+    ViewData["Title"] = "Contract Details";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-7">
+
+        <div class="card shadow-sm p-4">
+
+            <h2 class="fw-bold mb-4">Contract Details</h2>
+
+            <dl class="row">
+
+                <dt class="col-sm-4">Client</dt>
+                <dd class="col-sm-8">@Model.Client?.ContactDetails</dd>
+
+                <dt class="col-sm-4">Start Date</dt>
+                <dd class="col-sm-8">@Model.StartDate.ToShortDateString()</dd>
+
+                <dt class="col-sm-4">End Date</dt>
+                <dd class="col-sm-8">@Model.EndDate.ToShortDateString()</dd>
+
+                <dt class="col-sm-4">Status</dt>
+                <dd class="col-sm-8">@Model.Status</dd>
+
+                <dt class="col-sm-4">Service Level</dt>
+                <dd class="col-sm-8">@Model.ServiceLevel</dd>
+
+                <dt class="col-sm-4">Agreement</dt>
+                <dd class="col-sm-8">
+                    @if (!string.IsNullOrEmpty(Model.AgreementFilePath))
+                    {
+                        <a asp-action="DownloadFile"
+                           asp-route-fileName="@System.IO.Path.GetFileName(Model.AgreementFilePath)"
+                           class="btn btn-sm btn-outline-primary"
+                           target="_blank">
+                            View PDF
+                        </a>
+                    }
+                    else
+                    {
+                        <span class="text-muted">No file uploaded</span>
+                    }
+                </dd>
+
+            </dl>
+
+            <div class="d-flex gap-2 mt-3">
+
+                <a asp-action="Edit"
+                   asp-route-id="@Model.Id"
+                   class="btn btn-warning">
+                    Edit
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-outline-secondary">
+                    Back
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

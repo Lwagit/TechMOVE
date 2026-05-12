@@ -1,0 +1,112 @@
+html {
+    font-size: 14px;
+}
+
+body {
+    background-color: #f4f7fa;
+    font-family: 'Segoe UI', sans-serif;
+    color: #1f2937;
+}
+
+/* NAVBAR */
+
+.custom-navbar {
+    background: linear-gradient(to right, #111827, #1f2937);
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+    .nav-link:hover {
+        color: #60a5fa !important;
+    }
+
+/* DASHBOARD */
+
+.hero-section {
+    padding: 50px 20px;
+}
+
+.dashboard-card {
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    height: 100%;
+}
+
+    .dashboard-card:hover {
+        transform: translateY(-5px);
+    }
+
+.dashboard-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+/* TABLES */
+
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+    .table thead {
+        background-color: #111827;
+        color: white;
+    }
+
+/* FORMS */
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.btn-primary {
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+/* FOOTER */
+
+.footer-modern {
+    background: #111827;
+    color: white;
+    padding: 20px;
+}
+
+/* FORM CARDS */
+
+.form-card {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+.badge {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+}

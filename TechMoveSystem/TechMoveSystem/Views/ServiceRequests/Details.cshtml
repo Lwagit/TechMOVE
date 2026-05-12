@@ -1,0 +1,56 @@
+﻿@model TechMoveSystem.Models.ServiceRequest
+
+@{
+    ViewData["Title"] = "Service Request Details";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-7">
+
+        <div class="card shadow-sm p-4">
+
+            <h2 class="fw-bold mb-4">Service Request Details</h2>
+
+            <dl class="row">
+
+                <dt class="col-sm-4">Contract</dt>
+                <dd class="col-sm-8">@Model.Contract?.ServiceLevel</dd>
+
+                <dt class="col-sm-4">Description</dt>
+                <dd class="col-sm-8">@Model.Description</dd>
+
+                <dt class="col-sm-4">USD Cost</dt>
+                <dd class="col-sm-8">@Model.USD_Cost</dd>
+
+                <dt class="col-sm-4">Exchange Rate</dt>
+                <dd class="col-sm-8">@Model.ExchangeRate</dd>
+
+                <dt class="col-sm-4">Local Cost (ZAR)</dt>
+                <dd class="col-sm-8">@Model.LocalCostZAR</dd>
+
+                <dt class="col-sm-4">Status</dt>
+                <dd class="col-sm-8">@Model.Status</dd>
+
+            </dl>
+
+            <div class="d-flex gap-2 mt-3">
+
+                <a asp-action="Edit"
+                   asp-route-id="@Model.Id"
+                   class="btn btn-warning">
+                    Edit
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-outline-secondary">
+                    Back
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
