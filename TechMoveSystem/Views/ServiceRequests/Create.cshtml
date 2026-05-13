@@ -1,0 +1,74 @@
+﻿@model TechMoveSystem.Models.ServiceRequest
+
+@{
+    ViewData["Title"] = "Create Service Request";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-7">
+
+        <div class="form-card">
+
+            <h2 class="fw-bold mb-4">
+                Create Service Request
+            </h2>
+
+            <form asp-action="Create">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label asp-for="ContractId" class="form-label"></label>
+
+                    <select asp-for="ContractId"
+                            class="form-select"
+                            asp-items="ViewBag.ContractId">
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Description" class="form-label"></label>
+
+                    <input asp-for="Description" class="form-control" />
+
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="USD_Cost" class="form-label"></label>
+
+                    <input asp-for="USD_Cost" class="form-control" />
+
+                    <span asp-validation-for="USD_Cost" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Status" class="form-label"></label>
+
+                    <select asp-for="Status" class="form-select">
+                        <option>Pending</option>
+                        <option>Approved</option>
+                        <option>Completed</option>
+                    </select>
+                </div>
+
+                <div class="d-flex gap-2 mt-4">
+
+                    <button type="submit" class="btn btn-dark">
+                        Create Request
+                    </button>
+
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        Back
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

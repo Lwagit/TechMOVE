@@ -1,0 +1,533 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{691C6DBC-6442-4C08-9C4A-10C23EBC7F92}|TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem.tests\\controllers\\servicerequesttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691C6DBC-6442-4C08-9C4A-10C23EBC7F92}|TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj|solutionrelative:techmovesystem.tests\\controllers\\servicerequesttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691C6DBC-6442-4C08-9C4A-10C23EBC7F92}|TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem.tests\\techmovesystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{691C6DBC-6442-4C08-9C4A-10C23EBC7F92}|TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj|solutionrelative:techmovesystem.tests\\techmovesystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691C6DBC-6442-4C08-9C4A-10C23EBC7F92}|TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691C6DBC-6442-4C08-9C4A-10C23EBC7F92}|TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj|solutionrelative:techmovesystem.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\contracts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\contracts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\servicerequests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\servicerequests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\servicerequests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\servicerequests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\servicerequests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\servicerequests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\clients\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\clients\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\clients\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\clients\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\contracts\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\contracts\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\contracts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\contracts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\controllers\\servicerequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\controllers\\servicerequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\clients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\clients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\clients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\clients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\servicerequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\servicerequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|c:\\users\\siyab\\source\\repos\\techmovesystem\\techmovesystem\\migrations\\20260512110732_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{349D321E-4D26-44D0-9072-10824272AC18}|TechMoveSystem\\TechMoveSystem.csproj|solutionrelative:techmovesystem\\migrations\\20260512110732_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceRequestTests.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem.Tests\\Controllers\\ServiceRequestTests.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem.Tests\\Controllers\\ServiceRequestTests.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem.Tests\\Controllers\\ServiceRequestTests.cs",
+              "RelativeToolTip": "TechMoveSystem.Tests\\Controllers\\ServiceRequestTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:19:20.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TechMoveSystem.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj",
+              "RelativeDocumentMoniker": "TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj",
+              "RelativeToolTip": "TechMoveSystem.Tests\\TechMoveSystem.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T09:17:32.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "TechMoveSystem.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:12:51.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Details.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\ServiceRequests\\Details.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Details.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\ServiceRequests\\Details.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:35:49.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\ServiceRequests\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Delete.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\ServiceRequests\\Delete.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwDQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:35:34.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Contracts\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Edit.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Contracts\\Edit.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:20:30.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Details.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Contracts\\Details.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Details.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Contracts\\Details.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:20:12.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Contracts\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Delete.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Contracts\\Delete.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:19:49.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Clients\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Delete.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Clients\\Delete.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:18:02.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContractsController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Controllers\\ContractsController.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Controllers\\ContractsController.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Controllers\\ContractsController.cs",
+              "RelativeToolTip": "TechMoveSystem\\Controllers\\ContractsController.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAuwOwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:48:24.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\ServiceRequests\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Edit.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\ServiceRequests\\Edit.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T17:36:04.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Details.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Clients\\Details.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Details.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Clients\\Details.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:39:56.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CurrencyService.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Services\\CurrencyService.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Services\\CurrencyService.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Services\\CurrencyService.cs",
+              "RelativeToolTip": "TechMoveSystem\\Services\\CurrencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:50:10.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ServiceRequest.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Models\\ServiceRequest.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Models\\ServiceRequest.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Models\\ServiceRequest.cs",
+              "RelativeToolTip": "TechMoveSystem\\Models\\ServiceRequest.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:49:40.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Models\\Contract.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Models\\Contract.cs",
+              "RelativeToolTip": "TechMoveSystem\\Models\\Contract.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:49:17.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Contracts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Index.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Contracts\\Index.cshtml",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAQwLwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:33:28.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Create.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Contracts\\Create.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Contracts\\Create.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Contracts\\Create.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwFoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:33:42.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Controllers\\ServiceRequestsController.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Controllers\\ServiceRequestsController.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Controllers\\ServiceRequestsController.cs",
+              "RelativeToolTip": "TechMoveSystem\\Controllers\\ServiceRequestsController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAmwKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:48:52.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\ServiceRequests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Index.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\ServiceRequests\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwF0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:34:11.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TechMoveSystem\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TechMoveSystem\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAswG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-12T16:30:55.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Clients\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Edit.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Clients\\Edit.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:27:10.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Clients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Index.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Clients\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:26:32.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Create.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Clients\\Create.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Clients\\Create.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Clients\\Create.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAuwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:26:29.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\ServiceRequests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\ServiceRequests\\Create.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T16:34:26.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwFUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T11:24:33.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TechMoveSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T11:23:59.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TechMoveSystem\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:14:29.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "TechMoveSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\appsettings.json",
+              "RelativeToolTip": "TechMoveSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T11:12:37.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Program.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Program.cs",
+              "RelativeToolTip": "TechMoveSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:12:33.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260512110732_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Migrations\\20260512110732_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TechMoveSystem\\Migrations\\20260512110732_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\siyab\\source\\repos\\TechMoveSystem\\TechMoveSystem\\Migrations\\20260512110732_InitialCreate.cs",
+              "RelativeToolTip": "TechMoveSystem\\Migrations\\20260512110732_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:07:33.481Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

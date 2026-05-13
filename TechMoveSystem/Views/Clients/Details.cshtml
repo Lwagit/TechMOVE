@@ -1,0 +1,47 @@
+﻿@model TechMoveSystem.Models.Client
+
+@{
+    ViewData["Title"] = "Client Details";
+}
+
+<div class="row justify-content-center">
+
+    <div class="col-lg-6">
+
+        <div class="card shadow-sm p-4">
+
+            <h2 class="fw-bold mb-4">Client Details</h2>
+
+            <dl class="row">
+
+                <dt class="col-sm-4">Name</dt>
+                <dd class="col-sm-8">@Model.Name</dd>
+
+                <dt class="col-sm-4">Contact</dt>
+                <dd class="col-sm-8">@Model.ContactDetails</dd>
+
+                <dt class="col-sm-4">Region</dt>
+                <dd class="col-sm-8">@Model.Region</dd>
+
+            </dl>
+
+            <div class="d-flex gap-2 mt-3">
+
+                <a asp-action="Edit"
+                   asp-route-id="@Model.Id"
+                   class="btn btn-warning">
+                    Edit
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-outline-secondary">
+                    Back
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
